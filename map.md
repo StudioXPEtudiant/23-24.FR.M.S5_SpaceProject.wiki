@@ -1,8 +1,3 @@
-![](https://discord.com/channels/1085356542628483133/1207111267563872357/1237524369174036480)
+![](C:\Users\nanla\Downloads\20240507_175934.jpg)
 
-[map 1]
-
-
-[map 2]
-
-![](https://discord.com/channels/1085356542628483133/1207111267563872357/1237524369174036480)
+![](C:\Users\nanla\Downloads\20240507_175929.jpg)
